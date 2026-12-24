@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "September 25, 2026";
+const LAST_UPDATED = "December 25, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -149,17 +149,43 @@ export default function PrivacyPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="11. Changes to This Policy">
+      <LegalSection title="11. Social Media Publishing Tool (Zenki Publisher)">
+        <p>
+          Zenki Lab uses an internal publishing tool, &quot;Zenki Publisher&quot;, to schedule and publish our own
+          videos and posts to our own accounts on TikTok, Instagram, Facebook, YouTube and Threads, and to read how
+          those posts perform. It is used only by Zenki Lab and the brands run by the same owner. It is not offered
+          to the public, and it never posts to an account that has not been connected by that account&apos;s owner.
+        </p>
+        <p>When a Zenki Lab account is connected, for example through TikTok Login Kit or the Content Posting API, we receive:</p>
+        <ul className="list-disc space-y-1.5 pl-5">
+          <li>The account identifier, username, display name and profile picture</li>
+          <li>Basic profile and engagement statistics, and the list of videos and their public statistics</li>
+          <li>An access token, which lets the tool publish or upload on the account&apos;s behalf and read the statistics above</li>
+        </ul>
+        <p>
+          We use this information only to publish our own content, to review our own results, and to keep the
+          connection working. We do not sell it, share it with advertisers or data brokers, or use it to build
+          profiles of other people. Tokens are kept on access-restricted servers operated by Zenki Lab and are used
+          only by the tool. You can disconnect an account at any time from the platform&apos;s own settings (for
+          TikTok: Settings, Security and permissions, Apps and services permissions) or ask us to remove stored
+          connection data at <LegalLink href="mailto:privacy@zenkilab.com">privacy@zenkilab.com</LegalLink>.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="12. Changes to This Policy">
         <p>
           We may update this policy from time to time. The &quot;Last updated&quot; date at the top of this page
           reflects the most recent changes.
         </p>
       </LegalSection>
 
-      <LegalSection title="12. Contact">
+      <LegalSection title="13. Contact">
         <p>Zenki Lab</p>
         <p>
           Email: <LegalLink href="mailto:zenkilabhq@gmail.com">zenkilabhq@gmail.com</LegalLink>
+        </p>
+        <p>
+          Privacy requests: <LegalLink href="mailto:privacy@zenkilab.com">privacy@zenkilab.com</LegalLink>
         </p>
         <p>
           Website: <LegalLink href="https://zenkilab.com">https://zenkilab.com</LegalLink>

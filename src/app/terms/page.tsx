@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "September 25, 2026";
+const LAST_UPDATED = "December 25, 2026";
 
 export default function TermsPage() {
   return (
@@ -147,7 +147,17 @@ export default function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="12. Limitation of Liability">
+      <LegalSection title="12. Social Media Content and Zenki Publisher">
+        <p>
+          Zenki Lab publishes its own videos and posts on TikTok, Instagram, Facebook, YouTube and Threads, partly
+          through an internal tool called Zenki Publisher. The tool is for Zenki Lab&apos;s own use. It is not a
+          service offered to customers, and using our website, quote or ordering features does not give you access
+          to it. Our social accounts and posts are also subject to the terms of each platform. If you appear in
+          our content or want something removed, contact <LegalLink href="mailto:privacy@zenkilab.com">privacy@zenkilab.com</LegalLink>.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="13. Limitation of Liability">
         <p>
           To the extent permitted by law, Zenki Lab&apos;s liability for any issue with a quote, order, or our
           website is limited to the remedies described in our Refund Policy or to the amount you paid for the
@@ -156,7 +166,7 @@ export default function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="13. Changes to These Terms">
+      <LegalSection title="14. Changes to These Terms">
         <p>
           We may update these Terms from time to time. The &quot;Last updated&quot; date at the top of this page
           reflects the most recent changes. Continuing to use our website or place orders after changes take effect
@@ -164,11 +174,11 @@ export default function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="14. Governing Law">
+      <LegalSection title="15. Governing Law">
         <p>These Terms are governed by the laws of Sri Lanka.</p>
       </LegalSection>
 
-      <LegalSection title="15. Contact">
+      <LegalSection title="16. Contact">
         <p>Zenki Lab</p>
         <p>
           Email: <LegalLink href="mailto:zenkilabhq@gmail.com">zenkilabhq@gmail.com</LegalLink>
